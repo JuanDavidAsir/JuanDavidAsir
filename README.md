@@ -1,4 +1,4 @@
-# Práctica - GitHub con Markdown
+# GitHub con Markdown
 ## Juan David Hernández Solano - Técnico ASIR
 ### 1º ASIR --- IES Alcántara
 
